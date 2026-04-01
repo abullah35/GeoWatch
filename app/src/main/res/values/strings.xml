@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GeoWatch</string>
+    <string name="title_mini">GPS</string>
+    <string name="subtitle_gps">Live GPS coordinates for Wear OS</string>
+    <string name="subtitle_short">Live GPS for Wear OS</string>
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+    <string name="label_lat_short">Lat</string>
+    <string name="label_lon_short">Lon</string>
+    <string name="accuracy_unknown">Accuracy: --</string>
+    <string name="accuracy_value">Accuracy: %1$s m</string>
+    <string name="action_exit">Exit</string>
+    <string name="version_placeholder">v1.0</string>
+    <string name="version_value">v%1$s</string>
+    <string name="status_waiting_permission">Waiting for location permission</string>
+    <string name="status_searching">Searching for GPS signal</string>
+    <string name="status_ready">Location updated</string>
+    <string name="status_ready_short">Last update</string>
+    <string name="last_update_label">Last update</string>
+    <string name="last_update_compact">Last update %1$s</string>
+    <string name="status_permission_denied">Location permission denied</string>
+</resources>

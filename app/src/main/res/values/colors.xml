@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#07131C</color>
+    <color name="card_background">#102534</color>
+    <color name="title_text">#E8F5FF</color>
+    <color name="status_text">#7ED8FF</color>
+    <color name="label_text">#87AFC3</color>
+    <color name="value_text">#FFFFFF</color>
+    <color name="secondary_text">#B9D7E7</color>
+    <color name="exit_button">#D14B45</color>
+    <color name="launcher_background">#07131C</color>
+</resources>
